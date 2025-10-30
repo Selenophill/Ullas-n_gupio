@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">ULLAS N</h1>
+      <button id="theme-toggle" aria-label="Toggle dark mode">Dark</button>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="container main-grid">
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>Highly motivated and enthusiastic learner with a strong passion for DevOps, Artificial Intelligence (AI), and
+ Cloud services. Thrives in collaborative environments and is eager to contribute innovative ideas and practical
+ solutions. Looking forward to leveraging technical knowledge and curiosity to drive impactful projects in
+ DevOps, AI, and ML..</p>
+    </section>
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Languages: Python, C++ , TypeScript , Node.js , SQL , MySQL</li>
+        <li> AI & Machine Learning : TensorFlow , PyTorch , Scikit-learn , Pandas , NumPy , NLP , LLM API Integration</li>
+        <li> Developer Tools: Git, Docker, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse</li>
+        <li> Cloud & DevOps: : Amazon Web Services (AWS) , AWS Lambda , API Gateway , S3 , CloudWatch , IAM</li>
+      </ul>
+    </section>
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>AI Chatbot</h3>
+          <p>• Ascalable, serverless AI chatbot on AWS using API Gateway to create a RESTful API that triggers a
+ Python Lambda function</p>
+        <p>• This function processes user input, integrates with (LLM) API for responses</p>
+        <p>• Technologies Used: AWS Services: Lambda, API Gateway, S3, IAM, , LLM API, RESTful APIs, Python</p>
+        </article>
+        <article class="project">
+          <h3> Refactormate : AI Powered</h3>
+          <p>Technologies Used: Python,TypeScript,TensorFlow,PyTorch, Scikit-learn,Pandas and Lang API</p>
+ <p>• This project uses AI (ML, NLP, etc.) to automate and improve code refactoring.</p>
+ <p>• AI tools analyze code to find areas for improvement (code smells, complexity) and suggest or apply refactoring.</p>
+ <p>• The goal is better code quality, maintainability, and efficiencys</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+          <div class="error" id="error-name" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <div class="error" id="error-email" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <div class="error" id="error-message" aria-live="polite"></div>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+        <div class="success" id="form-success" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 </p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
